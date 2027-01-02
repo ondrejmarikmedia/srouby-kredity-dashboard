@@ -1,5 +1,5 @@
 {
-  "lastSync": "2027-01-01T01:56:56.348Z",
+  "lastSync": "2027-01-02T01:56:56.943Z",
   "spends": [
     {
       "platforma": "Sklik",
@@ -294,12 +294,17 @@
     {
       "platforma": "Sklik",
       "obdobi": "2026-12",
-      "spend": 1236.7
+      "spend": 1240.9
     },
     {
       "platforma": "Google Ads",
       "obdobi": "2027-01",
-      "spend": 0.98
+      "spend": 152.64
+    },
+    {
+      "platforma": "Sklik",
+      "obdobi": "2027-01",
+      "spend": 42.97
     }
   ]
 }
